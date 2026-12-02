@@ -9,6 +9,11 @@
 
 Developed with a core focus on **Ramsar Convention Article 3.2**, the platform utilizes automated ingestion of *Sentinel-2 STAC* data and integrates an advanced local Artificial Intelligence engine to detect, analyze, and report ecological shifts (such as water retreat, vegetative degradation, and dry bed expansion) over time.
 
+**Research and demonstration scope:** satellite catalog access, derived indices,
+and ecological risk assessments have different provenance and uncertainty.
+Verify sources, timestamps, methods, and independent validation before using
+results; this project is not a substitute for official wetland assessments.
+
 ---
 
 ## ✨ Core Features
@@ -41,19 +46,24 @@ This repository contains the essential execution environment. Heavy geospatial `
 
 1.  **Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/TerraScope.git
+git clone https://github.com/fazeli1977-dot/TerraScope.git
 cd TerraScope
+```
 
-Install Backend & Frontend Dependencies
-bash
+2. **Install Node.js dependencies**
+```bash
 npm install
+```
 
-Run the Local Server
-bash
+3. **Run the local server**
+```bash
 node server.js
+```
 
 Navigate to http://localhost:3000 in your browser.
-🔬 System Architecture
+
+## 🔬 System Architecture
+
 The Data Engine (Python): Automatically fetches and processes satellite metrics using on-the-fly EO cloud APIs.
 Backend & Logic (Node.js/Express): Manages processing queues and serves strict JSON responses for the UI.
 UI/UX (HTML5/CSS3/Vanilla JS + Leaflet): Renders interactive high-performance map instances with dynamic bounding boxes based on precise GeoJSON structures.
